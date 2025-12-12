@@ -9,6 +9,7 @@
    day8
    day9
    day10
+   day11
  )
  (libraries lp lp-glpk)
  )
