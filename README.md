@@ -19,6 +19,17 @@ Project structure
     └── inputs # it's here, but in .gitignore
         └── day1 # test data
 
+2026
+└── clojure # per language
+    ├── susliko # dir per user
+    │   ├── src
+    │   │   ├── dayX.clj # script per day
+    │   │   └── utils.clj
+    │   └── resources
+    │       └── day1
+    │           ├── input.txt # it's here, but in .gitignore
+    │           └── sample.txt
+    └── deps.edn
 ```
 
 ## Gleam
@@ -37,3 +48,13 @@ dune exec <user>/<filename>.exe
 e.g. `dune exec susliko/day01.exe`
 
 For "watch" mode add '-w' at the end.
+
+## Clojure
+To run a script (when inside [./2026/clojure](./2026/clojure)):
+```
+clj -M -m day<X>
+```
+
+e.g. `clj -M -m day1`
+
+REPL: plain `clj` in a terminal, or `clj -M:nrepl` to connect an editor.

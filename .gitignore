@@ -18,3 +18,10 @@ erl_*/
 deps/
 
 input.txt
+
+# Clojure CLI classpath cache and nREPL port file
+.cpcache/
+.clj-kondo/
+.nrepl-port
+
+.lsp/
